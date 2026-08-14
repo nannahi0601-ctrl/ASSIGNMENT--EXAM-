@@ -143,6 +143,24 @@ if __name__ == "__main__":
 
 
 
+# --- Real transcript ---
+# Prompt:
+# Extract the movie review information from the text below and reply with ONLY
+# a single JSON object and nothing else - no explanation, no markdown code
+# fences, no extra text.
+# The JSON object must have exactly these 3 keys:
+#   "title": string, the movie title
+#   "rating": integer from 1 to 10
+#   "sentiment": either "positive" or "negative"
+# Review: "Saw Dune yesterday - absolutely loved it, easily 9/10!"
+# Example output format: {"title": "Dune", "rating": 9, "sentiment": "positive"}
+#
+# Raw reply:
+# {"title": "Dune", "rating": 9, "sentiment": "positive"}
+
+
+
+
 # Bonus (+5 P): temperature=0 vs temperature=1.5 retry/failure comparison
 
 def run_bonus_experiment():
